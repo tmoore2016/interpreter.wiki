@@ -1,4 +1,3 @@
-## Welcome to the Doorkey wiki!
 # **Doorkey, a Monkey Derivative** by Travis Moore
 ## Doorkey is a tested interpreter written in the Go language, https://golang.org/
 
